@@ -7,6 +7,7 @@ on:
       - index.html
       - tatra/**
       - hungmobile/**
+      - hungmobile-html/**
       - .github/workflows/deploy-pages.yml
   workflow_dispatch:
 
@@ -30,9 +31,11 @@ jobs:
           cp index.html _site/index.html
           cp -R tatra _site/tatra
           cp -R hungmobile _site/hungmobile
+          cp -R hungmobile-html _site/hungmobile-html
           touch _site/.nojekyll
           test -s _site/tatra/index.html
           test -s _site/hungmobile/index.html
+          test -s _site/hungmobile-html/index.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
