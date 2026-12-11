@@ -1,43 +1,21 @@
 <!doctype html>
 <html lang="vi">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex,nofollow">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
 <title>Design Showcase · Thư viện demo giao diện</title>
 <style>
-:root{font-family:Inter,"Segoe UI",Arial,sans-serif;color:#15253b;background:#f8fafc}*{box-sizing:border-box}
-body{margin:0}a{color:inherit;text-decoration:none}a:focus-visible{outline:3px solid #1485eb;outline-offset:5px}
-.wrap{max-width:1040px;margin:auto;padding:0 24px}
-header{padding:27px 0;border-bottom:1px solid #e1e8ef;background:#fff}.head{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
-.brand{font-weight:800;letter-spacing:-.04em;font-size:23px}.brand span{color:#20a263}.meta{color:#6a7b90;font-size:13px}
-main{padding:75px 0 85px}.eyebrow{color:#13805f;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
-h1{font-size:clamp(36px,6vw,65px);letter-spacing:-.055em;line-height:1.04;margin:14px 0 20px;font-weight:700}
-.intro{color:#66768a;line-height:1.8;max-width:660px;margin-bottom:42px}
-.demo{display:grid;grid-template-columns:1.1fr .9fr;border:1px solid #dfebef;border-radius:24px;overflow:hidden;background:#fff;box-shadow:0 24px 70px #124d7b0d;transition:transform .35s ease,box-shadow .35s ease}
-.demo:hover{transform:translateY(-4px);box-shadow:0 27px 80px #0f6aa81d}
-.art{min-height:300px;padding:34px;display:flex;flex-direction:column;justify-content:space-between;background:radial-gradient(circle at 80% 15%,#dafbf2,transparent 50%),linear-gradient(145deg,#d5f3ff,#a5dcfa 55%,#f4fff8)}
-.art-title{font-size:clamp(28px,4vw,46px);font-weight:780;letter-spacing:-.045em;line-height:1.05;color:#10447f}
-.art-tag{font-size:12px;font-weight:720;letter-spacing:.12em;color:#155e97}
-.wave{height:45px;width:100%;background:#23ac59;clip-path:polygon(0 42%,12% 50%,28% 30%,44% 65%,61% 42%,77% 15%,100% 42%,100% 100%,0 100%);border-radius:10px}
-.content{padding:38px 36px;display:flex;flex-direction:column;justify-content:center;gap:15px}
-.content h2{font-size:30px;letter-spacing:-.04em;margin:0}.content p{color:#67758a;line-height:1.75;margin:0}
-.pill{background:#eaf7ee;color:#188d48;font-size:12px;font-weight:750;padding:7px 12px;border-radius:25px;align-self:flex-start}
-.action{display:inline-flex;align-items:center;gap:13px;border-radius:99px;background:#0b599c;color:white;font-weight:700;padding:14px 22px;align-self:flex-start;margin-top:10px;transition:background .2s ease}
-.demo:hover .action{background:#058c56}
+:root{font-family:Inter,"Segoe UI",Arial,sans-serif;color:#15253b;background:#f8fafc}*{box-sizing:border-box}body{margin:0}a{color:inherit;text-decoration:none}a:focus-visible{outline:3px solid #1485eb;outline-offset:5px}.wrap{max-width:1080px;margin:auto;padding:0 24px}
+header{padding:27px 0;border-bottom:1px solid #e1e8ef;background:#fff}.head{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.brand{font-weight:800;letter-spacing:-.04em;font-size:23px}.brand span{color:#20a263}.meta{color:#6a7b90;font-size:13px}
+main{padding:75px 0 85px}.eyebrow{color:#13805f;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}h1{font-size:clamp(36px,6vw,65px);letter-spacing:-.055em;line-height:1.04;margin:14px 0 20px;font-weight:700}.intro{color:#66768a;line-height:1.8;max-width:660px;margin-bottom:42px}
+.grid{display:grid;gap:22px}.demo{display:grid;grid-template-columns:1.05fr .95fr;border:1px solid #dfebef;border-radius:24px;overflow:hidden;background:#fff;box-shadow:0 24px 70px #124d7b0d;transition:transform .35s ease,box-shadow .35s ease}.demo:hover{transform:translateY(-4px);box-shadow:0 27px 80px #0f6aa81d}
+.art{min-height:280px;padding:34px;display:flex;flex-direction:column;justify-content:space-between;background:radial-gradient(circle at 80% 15%,#dafbf2,transparent 50%),linear-gradient(145deg,#d5f3ff,#a5dcfa 55%,#f4fff8)}.art.hm{background:radial-gradient(circle at 75% 10%,#ffd9df,transparent 45%),linear-gradient(145deg,#fff7f8,#ffdce3 60%,#fff)}.art-title{font-size:clamp(28px,4vw,46px);font-weight:780;letter-spacing:-.045em;line-height:1.05;color:#10447f}.hm .art-title{color:#c70d2b}.art-tag{font-size:12px;font-weight:720;letter-spacing:.12em;color:#155e97}.hm .art-tag{color:#b90d28}.wave{height:45px;width:100%;background:#23ac59;clip-path:polygon(0 42%,12% 50%,28% 30%,44% 65%,61% 42%,77% 15%,100% 42%,100% 100%,0 100%);border-radius:10px}.hm .wave{background:#db1635;clip-path:polygon(0 65%,16% 50%,35% 68%,55% 35%,72% 62%,100% 28%,100% 100%,0 100%)}
+.content{padding:38px 36px;display:flex;flex-direction:column;justify-content:center;gap:15px}.content h2{font-size:30px;letter-spacing:-.04em;margin:0}.content p{color:#67758a;line-height:1.75;margin:0}.pill{background:#eaf7ee;color:#188d48;font-size:12px;font-weight:750;padding:7px 12px;border-radius:25px;align-self:flex-start}.hm-pill{background:#fff0f2;color:#ca1230}.action{display:inline-flex;align-items:center;gap:13px;border-radius:99px;background:#0b599c;color:white;font-weight:700;padding:14px 22px;align-self:flex-start;margin-top:10px}.demo:hover .action{background:#058c56}.demo.hm-card:hover .action{background:#b80b28}.hm-card .action{background:#d9102f}
 footer{padding:23px 0;border-top:1px solid #dce4ed;color:#7b8a99;font-size:13px}
-@media(max-width:700px){main{padding:45px 0}.demo{grid-template-columns:1fr}.art{min-height:230px;padding:28px}.content{padding:28px}.intro{margin-bottom:26px}}
+@media(max-width:700px){main{padding:45px 0}.demo{grid-template-columns:1fr}.art{min-height:220px;padding:28px}.content{padding:28px}.intro{margin-bottom:26px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
-</style>
-</head>
-<body>
-<header><div class="wrap head"><div class="brand">Design<span>Showcase</span>.</div><div class="meta">Thư viện bản dựng thử nghiệm · UI concepts</div></div></header>
-<main class="wrap">
-<p class="eyebrow">Design Knowledge · Prototype Gallery</p>
-<h1>Mẫu giao diện<br>đã thử nghiệm.</h1>
-<p class="intro">Các bản thiết kế HTML/CSS/JS phục vụ xem trước và đánh giá thẩm mỹ. Đây là những concept độc lập, không phải website chính thức của các thương hiệu được minh họa.</p>
-<a class="demo" href="./tatra/" aria-label="Mở demo website TATRA">
-<div class="art"><span class="art-tag">HEALTHCARE · CORPORATE</span><div class="art-title">Sức khỏe<br>trong từng<br>thiết kế.</div><div class="wave" aria-hidden="true"></div></div>
-<div class="content"><span class="pill">Demo tương tác · Responsive</span><h2>TATRA Healthcare</h2><p>Thiết kế theo tinh thần mẫu tham khảo: xanh dương, xanh lá, khối sản phẩm nổi bật, đường cong mềm và chuyển động tinh tế.</p><span class="action">Xem demo <span aria-hidden="true">↗</span></span></div>
-</a>
-</main>
-<footer><div class="wrap">Concept UI only · Không phải website chính thức · Không sử dụng cho giao dịch hoặc tư vấn y tế.</div></footer>
-</body></html>
+</style></head>
+<body><header><div class="wrap head"><div class="brand">Design<span>Showcase</span>.</div><div class="meta">Thư viện bản dựng thử nghiệm · UI concepts</div></div></header>
+<main class="wrap"><p class="eyebrow">Design Knowledge · Prototype Gallery</p><h1>Mẫu giao diện<br>đã thử nghiệm.</h1><p class="intro">Các bản thiết kế HTML/CSS/JS phục vụ xem trước và đánh giá thẩm mỹ. Đây là những concept độc lập, không phải website chính thức của các thương hiệu được minh họa.</p>
+<div class="grid">
+<a class="demo hm-card" href="./hungmobile/" aria-label="Mở demo Hưng Mobile"><div class="art hm"><span class="art-tag">ECOMMERCE · MOBILE RETAIL</span><div class="art-title">Công nghệ dễ chọn.<br>Mua máy an tâm.</div><div class="wave"></div></div><div class="content"><span class="pill hm-pill">Demo mới · Responsive</span><h2>Hưng Mobile</h2><p>Trang chủ dài, thoáng, đỏ–trắng theo mẫu đã duyệt; logo, banner, thông tin liên hệ, chính sách và nội dung lấy từ website Hưng Mobile hiện tại.</p><span class="action">Xem demo ↗</span></div></a>
+<a class="demo" href="./tatra/" aria-label="Mở demo website TATRA"><div class="art"><span class="art-tag">HEALTHCARE · CORPORATE</span><div class="art-title">Sức khỏe<br>trong từng<br>thiết kế.</div><div class="wave"></div></div><div class="content"><span class="pill">Demo tương tác · Responsive</span><h2>TATRA Healthcare</h2><p>Thiết kế theo tinh thần mẫu tham khảo: xanh dương, xanh lá, khối sản phẩm nổi bật, đường cong mềm và chuyển động tinh tế.</p><span class="action">Xem demo ↗</span></div></a>
+</div></main><footer><div class="wrap">Concept UI only · Không phải website chính thức của các thương hiệu minh họa.</div></footer></body></html>

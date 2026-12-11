@@ -1,4 +1,4 @@
-name: Publish Design Showcase (GitHub Pages)
+﻿name: Publish Design Showcase (GitHub Pages)
 
 on:
   push:
@@ -6,6 +6,7 @@ on:
     paths:
       - index.html
       - tatra/**
+      - hungmobile/**
       - .github/workflows/deploy-pages.yml
   workflow_dispatch:
 
@@ -25,11 +26,13 @@ jobs:
       - uses: actions/checkout@v4
       - name: Prepare static Pages artifact
         run: |
-          mkdir -p _site/tatra
+          mkdir -p _site
           cp index.html _site/index.html
-          cp tatra/index.html _site/tatra/index.html
+          cp -R tatra _site/tatra
+          cp -R hungmobile _site/hungmobile
           touch _site/.nojekyll
           test -s _site/tatra/index.html
+          test -s _site/hungmobile/index.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
@@ -40,7 +43,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: 
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
