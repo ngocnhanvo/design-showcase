@@ -35,7 +35,7 @@ function send(method,params={}){return new Promise((resolve,reject)=>{const k=++
  const modal=await evalv('document.querySelector("#productDialog").open');
  if(!modal)throw Error('Product dialog did not open');
  await evalv('document.querySelector("#dialogClose").click()');
- await evalv('document.querySelector("#productGrid [data-action=compare][data-id=1]").click()');
+ await evalv('document.querySelector("#productGrid [data-action=compare]").click()');
  const compare=await evalv('Number(document.querySelector("#compareCount").textContent)');
  if(compare!==4)throw Error('Compare toggle failed: '+compare);
  await evalv('document.querySelector(".hero-actions [data-open-ai]").click()');
