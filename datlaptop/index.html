@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#08265d">
+  <meta name="description" content="DAT® Precision Laptop Store — bản thiết kế giao diện laptop hiện đại với tư vấn thông minh, so sánh cấu hình, bộ lọc sản phẩm và giỏ hàng tương tác.">
+  <meta property="og:title" content="DAT® — Precision Laptop Store | Design Concept">
+  <meta property="og:description" content="Thiết kế lại cửa hàng laptop với trải nghiệm mua sắm hiện đại và tính năng tương tác.">
+  <title>DAT® — Precision Laptop Store | Modern Experience</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./app.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Bỏ qua thanh điều hướng</a>
+<svg class="icon-bank" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="ic-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.1"/><path d="m16 16 5 5"/></symbol>
+  <symbol id="ic-arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="ic-right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="ic-left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+  <symbol id="ic-down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+  <symbol id="ic-bag" viewBox="0 0 24 24"><path d="M4 8h16l-1.2 12H5.2L4 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></symbol>
+  <symbol id="ic-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a8 8 0 0 1 16 0v2"/></symbol>
+  <symbol id="ic-compare" viewBox="0 0 24 24"><path d="M8 4H4v16h4M16 4h4v16h-4M8 8h8M8 16h8"/><path d="m11 5-3 3 3 3M13 13l3 3-3 3"/></symbol>
+  <symbol id="ic-truck" viewBox="0 0 24 24"><path d="M2 6h12v11H2zM14 10h4l4 4v3h-8"/><circle cx="7" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></symbol>
+  <symbol id="ic-shield" viewBox="0 0 24 24"><path d="M12 2 21 6v6c0 6-4 9-9 10-5-1-9-4-9-10V6l9-4Z"/><path d="m8 12 3 3 5-6"/></symbol>
+  <symbol id="ic-headset" viewBox="0 0 24 24"><path d="M3 14v-3a9 9 0 0 1 18 0v3M3 14h4v6H5a2 2 0 0 1-2-2v-4Zm18 0h-4v6h2a2 2 0 0 0 2-2v-4ZM17 21a6 6 0 0 1-6 1"/></symbol>
+  <symbol id="ic-tag" viewBox="0 0 24 24"><path d="M3 12 12 3h9v9l-9 9-9-9Z"/><circle cx="17" cy="7" r="1"/></symbol>
+  <symbol id="ic-refresh" viewBox="0 0 24 24"><path d="M20 7V3l-3 3a8.5 8.5 0 0 0-14 5M4 17v4l3-3a8.5 8.5 0 0 0 14-5"/><path d="M16 7h4M4 17h4"/></symbol>
+  <symbol id="ic-heart" viewBox="0 0 24 24"><path d="M20.8 4.7a5.5 5.5 0 0 0-7.8 0l-1 1-1-1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.5a5.5 5.5 0 0 0 0-7.8Z"/></symbol>
+  <symbol id="ic-filter" viewBox="0 0 24 24"><path d="M4 6h16M7 12h10m-7 6h4"/><circle cx="9" cy="6" r="2" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="ic-sparkles" viewBox="0 0 24 24"><path d="m12 2 2.2 7.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2L12 2ZM19 2l.7 2.3L22 5l-2.3.7L19 8l-.7-2.3L16 5l2.3-.7L19 2Z"/></symbol>
+  <symbol id="ic-cpu" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/></symbol>
+  <symbol id="ic-laptop" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="12" rx="1"/><path d="M2 20h20l-2-4H4l-2 4Z"/></symbol>
+  <symbol id="ic-bolt" viewBox="0 0 24 24"><path d="m13 2-9 12h7l-1 8 10-12h-7V2Z"/></symbol>
+  <symbol id="ic-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+  <symbol id="ic-close" viewBox="0 0 24 24"><path d="M5 5 19 19M19 5 5 19"/></symbol>
+  <symbol id="ic-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+  <symbol id="ic-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="ic-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="ic-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4 20-7ZM11 13l11-11"/></symbol>
+  <symbol id="ic-chat" viewBox="0 0 24 24"><path d="M21 12a9 9 0 0 1-9 9 9.4 9.4 0 0 1-4-.9L3 21l1.2-5A9 9 0 1 1 21 12Z"/><path d="M8 12h8"/></symbol>
+  <symbol id="ic-camera" viewBox="0 0 24 24"><path d="M3 7h5l2-3h4l2 3h5v13H3V7Z"/><circle cx="12" cy="13" r="4"/></symbol>
+  <symbol id="ic-wrench" viewBox="0 0 24 24"><path d="M21 5a7 7 0 0 1-9 9L5 21l-3-3 7-7a7 7 0 0 1 9-9l-4 4 4 4 3-5Z"/></symbol>
+  <symbol id="ic-card" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20m-15 5h4"/></symbol>
+  <symbol id="ic-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="ic-location" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="ic-mail" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m2 7 10 7L22 7"/></symbol>
+  <symbol id="ic-star" viewBox="0 0 24 24"><path d="m12 2 3.2 6.7L22 9.6l-5 4.8 1.2 7L12 18l-6.2 3.4 1.2-7-5-4.8 6.8-.9L12 2Z"/></symbol>
+</svg>
+<div id="progressLine" class="progress-line" aria-hidden="true"></div>
+<div class="site-announcement">
+  <div class="container announcement-inner">
+    <span><svg class="i"><use href="#ic-truck"/></svg> Giao hàng toàn quốc • Nhận máy tận nơi</span>
+    <span class="announcement-center"><svg class="i"><use href="#ic-shield"/></svg> Chọn đúng máy • Yên tâm sử dụng</span>
+    <span><svg class="i"><use href="#ic-headset"/></svg> Hỗ trợ tư vấn 24/7</span>
+  </div>
+</div>
+<header class="site-header" id="top">
+  <div class="container header-core">
+    <a class="brandmark" href="#top" aria-label="DAT Laptop, về đầu trang"><span class="brandmark-name">DAT<span>®</span></span><span class="brandmark-caption">Precision Laptop Store</span></a>
+    <form class="search-box" id="searchForm" role="search">
+      <svg class="i search-icon"><use href="#ic-search"/></svg>
+      <label for="siteSearch" class="sr-only">Tìm laptop</label>
+      <input id="siteSearch" type="search" autocomplete="off" placeholder="Tìm theo hãng, tên máy, cấu hình, nhu cầu...">
+      <button type="submit" aria-label="Tìm kiếm"><svg class="i"><use href="#ic-arrow"/></svg></button>
+      <div id="searchSuggestions" class="search-suggestions" hidden></div>
+    </form>
+    <div class="header-actions">
+      <button class="header-contact" type="button" data-open-ai><svg class="i"><use href="#ic-headset"/></svg><span><small>Chuyên gia tư vấn</small><strong>Hỏi DAT AI</strong></span></button>
+      <button class="header-icon" type="button" data-demo-account aria-label="Tài khoản"><svg class="i"><use href="#ic-user"/></svg><span>Tài khoản</span></button>
+      <button class="header-icon count-holder" type="button" id="compareOpen" aria-label="Xem danh sách so sánh"><svg class="i"><use href="#ic-compare"/></svg><span>So sánh</span><em id="compareCount" class="count-dot">0</em></button>
+      <button class="header-icon count-holder" type="button" id="cartOpen" aria-label="Mở giỏ hàng"><svg class="i"><use href="#ic-bag"/></svg><span>Giỏ hàng</span><em id="cartCount" class="count-dot">0</em></button>
+    </div>
+    <button class="mobile-menu-toggle icon-button" id="mobileMenuToggle" aria-label="Mở menu" aria-expanded="false" aria-controls="mobileMenu"><svg class="i"><use href="#ic-menu"/></svg></button>
+  </div>
+  <nav class="desktop-nav" aria-label="Điều hướng chính">
+    <div class="container nav-inner">
+      <div class="nav-mega-wrap">
+        <button type="button" class="category-trigger" id="categoryTrigger" aria-expanded="false" aria-controls="megaMenu"><svg class="i"><use href="#ic-menu"/></svg> Danh mục sản phẩm <svg class="i small-icon"><use href="#ic-down"/></svg></button>
+        <div id="megaMenu" class="mega-menu" hidden>
+          <div><strong>Chọn theo nhu cầu</strong><a href="#needs" data-use="student">Học tập / Sinh viên</a><a href="#needs" data-use="office">Văn phòng</a><a href="#needs" data-use="creator">Đồ hoạ / Sáng tạo</a><a href="#needs" data-use="gaming">Gaming</a></div>
+          <div><strong>Chọn theo thương hiệu</strong><a href="#catalog" data-brand="Apple">Apple MacBook</a><a href="#catalog" data-brand="Dell">Dell</a><a href="#catalog" data-brand="ASUS">ASUS</a><a href="#catalog" data-brand="Lenovo">Lenovo</a></div>
+          <div class="mega-promo"><span class="tiny-eyebrow">TƯ VẤN RIÊNG CHO BẠN</span><h3>Không biết chọn máy nào?</h3><p>Để DAT AI gợi ý cấu hình vừa đủ, đúng ngân sách.</p><button class="button button-primary button-sm" type="button" data-open-ai>Thử tư vấn <svg class="i"><use href="#ic-arrow"/></svg></button></div>
+        </div>
+      </div>
+      <a class="nav-link active" href="#top">Trang chủ</a>
+      <a class="nav-link" href="#catalog">Sản phẩm</a>
+      <a class="nav-link" href="#services">Dịch vụ</a>
+      <a class="nav-link nav-hot" href="#deals"><svg class="i"><use href="#ic-bolt"/></svg> Khuyến mãi</a>
+      <a class="nav-link" href="#articles">Tin công nghệ</a>
+      <a class="nav-link" href="#contact">Liên hệ</a>
+      <span class="nav-commit"><span class="online-dot"></span> Cửa hàng công nghệ của thế hệ mới</span>
+    </div>
+  </nav>
+  <nav class="mobile-menu" id="mobileMenu" aria-label="Điều hướng di động" hidden>
+    <a href="#needs">Chọn theo nhu cầu</a><a href="#deals">Ưu đãi hôm nay</a><a href="#catalog">Laptop bán chạy</a><a href="#compare">So sánh sản phẩm</a><a href="#services">Dịch vụ DAT</a><a href="#articles">Tin công nghệ</a>
+  </nav>
+</header>
+<main id="main">
+  <section class="hero" id="home" aria-label="DAT Laptop thế hệ mới">
+    <div class="hero-gridfx" aria-hidden="true"></div><div class="hero-aurora" aria-hidden="true"></div>
+    <div class="container hero-layout">
+      <div class="hero-copy" id="heroCopy">
+        <div class="hero-eyebrow"><span class="eyebrow-line"></span> DAT® — PRECISION LAPTOP STORE <span class="hero-bullet">✦</span> COLLECTION 2026</div>
+        <h1><span id="heroTitle">Laptop chuẩn gu.</span><span class="hero-gradient" id="heroAccent">Hiệu năng đúng chất.</span></h1>
+        <p id="heroDesc">Từ học tập, công việc đến sáng tạo — tìm chiếc laptop thực sự phù hợp với bạn, không phải chiếc đắt nhất.</p>
+        <div class="hero-actions">
+          <a class="button button-primary button-large magnetic" href="#catalog" id="heroPrimaryBtn">Khám phá laptop <svg class="i"><use href="#ic-arrow"/></svg></a>
+          <button class="button button-outline-light button-large" type="button" data-open-ai><svg class="i"><use href="#ic-sparkles"/></svg> Tư vấn chọn máy</button>
+        </div>
+        <div class="hero-metrics">
+          <div><svg class="i"><use href="#ic-cpu"/></svg><span><strong>Cấu hình đúng nhu cầu</strong><small>Hiệu năng vượt trội</small></span></div>
+          <div><svg class="i"><use href="#ic-shield"/></svg><span><strong>Chọn máy an tâm</strong><small>Hỗ trợ dễ dàng</small></span></div>
+          <div><svg class="i"><use href="#ic-laptop"/></svg><span><strong>Trải nghiệm khác biệt</strong><small>Tinh gọn, hiện đại</small></span></div>
+        </div>
+      </div>
+      <div class="hero-showcase" id="heroShowcase" aria-hidden="true">
+        <div class="showcase-halo halo-one"></div><div class="showcase-halo halo-two"></div>
+        <div class="showcase-platform"></div>
+        <img class="hero-laptop" src="./assets/laptop.svg" width="960" height="630" alt="">
+        <div class="floating-spec spec-top"><span class="spec-logo">✦</span><span><small>Laptop nổi bật</small><strong>MacBook Pro M3</strong><small>Hiệu năng bứt phá</small></span></div>
+        <div class="floating-spec spec-bottom"><span class="online-dot"></span><span>Precision performance <strong>2026</strong></span></div>
+        <span class="scene-star star-one">✦</span><span class="scene-star star-two">✧</span>
+      </div>
+    </div>
+    <button class="hero-arrow hero-prev" type="button" data-slide-dir="-1" aria-label="Slide trước"><svg class="i"><use href="#ic-left"/></svg></button>
+    <button class="hero-arrow hero-next" type="button" data-slide-dir="1" aria-label="Slide sau"><svg class="i"><use href="#ic-right"/></svg></button>
+    <div class="hero-pagination" aria-label="Chọn nội dung quảng bá"><button class="hero-dot active" type="button" data-slide="0" aria-label="Slide 1" aria-current="true"></button><button class="hero-dot" type="button" data-slide="1" aria-label="Slide 2"></button><button class="hero-dot" type="button" data-slide="2" aria-label="Slide 3"></button></div>
+    <span class="hero-bottom-glow" aria-hidden="true"></span>
+  </section>
+  <section class="brand-section" aria-label="Các thương hiệu laptop">
+    <div class="container brand-row"><div class="brand-intro">Khám phá laptop<br><strong>theo thương hiệu</strong><svg class="i"><use href="#ic-arrow"/></svg></div>
+      <div class="brand-marquee">
+        <button type="button" class="brand-logo" data-brand="Apple"><span class="brand-apple">●</span> Apple</button>
+        <button type="button" class="brand-logo" data-brand="Dell"><span class="brand-dell">DELL</span></button>
+        <button type="button" class="brand-logo" data-brand="ASUS"><span class="brand-asus">ASUS</span></button>
+        <button type="button" class="brand-logo" data-brand="Lenovo"><span class="brand-lenovo">Lenovo</span></button>
+        <button type="button" class="brand-logo" data-brand="HP"><span class="brand-hp">hp</span></button>
+        <button type="button" class="brand-logo" data-brand="Acer"><span class="brand-acer">acer</span></button>
+        <button type="button" class="brand-logo" data-brand="MSI"><span class="brand-msi">msi</span></button>
+      </div>
+    </div>
+  </section>
+  <section class="benefit-section"><div class="container benefits">
+    <div class="benefit"><span class="benefit-icon"><svg class="i"><use href="#ic-truck"/></svg></span><div><strong>Giao hàng toàn quốc</strong><small>Nhận máy tận nơi, thuận tiện</small></div></div>
+    <div class="benefit"><span class="benefit-icon"><svg class="i"><use href="#ic-shield"/></svg></span><div><strong>Bảo hành minh bạch</strong><small>An tâm với chính sách rõ ràng</small></div></div>
+    <div class="benefit"><span class="benefit-icon"><svg class="i"><use href="#ic-tag"/></svg></span><div><strong>Giá tốt mỗi ngày</strong><small>Nhiều lựa chọn phù hợp túi tiền</small></div></div>
+    <div class="benefit"><span class="benefit-icon"><svg class="i"><use href="#ic-refresh"/></svg></span><div><strong>Hỗ trợ đổi trả</strong><small>Tư vấn điều kiện cụ thể</small></div></div>
+  </div></section>
+  <section class="section needs-section" id="needs">
+    <div class="container">
+      <div class="section-heading reveal"><div><span class="section-kicker">CHỌN THEO PHONG CÁCH SỐNG</span><h2>Chiếc laptop dành riêng <em>cho bạn.</em></h2><p>Dù bạn đang làm gì, DAT giúp việc tìm đúng thiết bị trở nên dễ dàng hơn.</p></div><a class="section-link" href="#catalog">Khám phá tất cả <svg class="i"><use href="#ic-arrow"/></svg></a></div>
+      <div class="needs-grid">
+        <button type="button" class="need-card need-study reveal" data-use="student"><span class="need-pattern"></span><img src="./assets/laptop.svg" alt="" loading="lazy"><span class="need-caption"><span class="need-icon">🎓</span><span><strong>Học tập</strong><small>Nhẹ, bền bỉ, pin lâu</small></span><span class="circle-arrow"><svg class="i"><use href="#ic-arrow"/></svg></span></span></button>
+        <button type="button" class="need-card need-work reveal" data-use="office"><span class="need-pattern"></span><img src="./assets/laptop.svg" alt="" loading="lazy"><span class="need-caption"><span class="need-icon">▣</span><span><strong>Văn phòng</strong><small>Gọn nhẹ, đa nhiệm</small></span><span class="circle-arrow"><svg class="i"><use href="#ic-arrow"/></svg></span></span></button>
+        <button type="button" class="need-card need-design reveal" data-use="creator"><span class="need-pattern"></span><img src="./assets/laptop.svg" alt="" loading="lazy"><span class="need-caption"><span class="need-icon">✦</span><span><strong>Đồ họa</strong><small>Màn hình đẹp, xử lý mạnh</small></span><span class="circle-arrow"><svg class="i"><use href="#ic-arrow"/></svg></span></span></button>
+        <button type="button" class="need-card need-game reveal" data-use="gaming"><span class="need-pattern"></span><img src="./assets/laptop.svg" alt="" loading="lazy"><span class="need-caption"><span class="need-icon">⌘</span><span><strong>Gaming</strong><small>Hiệu năng cao, cực đã</small></span><span class="circle-arrow"><svg class="i"><use href="#ic-arrow"/></svg></span></span></button>
+      </div>
+    </div>
+  </section>
+  <section class="section deals-section" id="deals">
+    <div class="container">
+      <div class="section-heading deals-heading reveal"><div><span class="section-kicker">DEAL OF THE DAY · DEMO</span><h2><span class="text-flame">ϟ</span> Deal công nghệ <em>hôm nay</em></h2><p>Những lựa chọn đáng chú ý với mức giá hiển thị minh hoạ.</p></div><div class="deal-countdown"><span class="countdown-pulse"></span><span>Ưu đãi kết thúc sau</span><strong id="dealCountdown" aria-live="off">08:00:00</strong></div></div>
+      <div id="dealGrid" class="deal-grid" aria-live="polite"></div>
+      <div class="deals-bottom"><span><svg class="i"><use href="#ic-shield"/></svg> Cập nhật lựa chọn theo nhu cầu, không chạy theo giá đắt.</span><a class="section-link" href="#catalog">Xem toàn bộ laptop <svg class="i"><use href="#ic-arrow"/></svg></a></div>
+    </div>
+  </section>
+  <section class="section catalog-section" id="catalog">
+    <div class="container">
+      <div class="section-heading reveal"><div><span class="section-kicker">CURATED FOR YOU</span><h2>Laptop <em>được yêu thích.</em></h2><p>Lọc nhanh theo ngân sách, thương hiệu và công việc bạn cần.</p></div><div class="section-controls"><button type="button" class="button button-ghost button-sm mobile-filter-toggle" id="filterToggle"><svg class="i"><use href="#ic-filter"/></svg> Bộ lọc</button><label class="sort-label" for="sortSelect">Sắp xếp <select id="sortSelect"><option value="featured">Nổi bật nhất</option><option value="price-asc">Giá tăng dần</option><option value="price-desc">Giá giảm dần</option><option value="name">Tên A – Z</option></select></label></div></div>
+      <div class="catalog-layout">
+        <aside class="filter-panel" id="filterPanel" aria-label="Bộ lọc sản phẩm">
+          <div class="filter-title"><h3><svg class="i"><use href="#ic-filter"/></svg> Bộ lọc tìm kiếm</h3><button id="clearFilters" type="button">Xoá lọc</button></div>
+          <div class="filter-group"><div class="filter-group-title">Khoảng giá <span id="priceLabel">Đến 40 triệu</span></div><input id="priceMax" type="range" min="10000000" max="40000000" step="1000000" value="40000000" aria-label="Giá tối đa"><div class="price-ends"><small>10 triệu</small><small>40 triệu</small></div></div>
+          <fieldset class="filter-group"><legend class="filter-group-title">Hãng sản xuất</legend><div id="filterBrandList" class="filter-checks"><label><input type="checkbox" value="Apple"> Apple</label><label><input type="checkbox" value="Dell"> Dell</label><label><input type="checkbox" value="ASUS"> ASUS</label><label><input type="checkbox" value="Lenovo"> Lenovo</label><label><input type="checkbox" value="HP"> HP</label><label><input type="checkbox" value="Acer"> Acer</label><label><input type="checkbox" value="MSI"> MSI</label></div></fieldset>
+          <fieldset class="filter-group"><legend class="filter-group-title">Nhu cầu sử dụng</legend><div class="filter-checks"><label><input type="radio" name="usage" value="all" checked> Tất cả</label><label><input type="radio" name="usage" value="student"> Học tập</label><label><input type="radio" name="usage" value="office"> Văn phòng</label><label><input type="radio" name="usage" value="creator"> Đồ hoạ</label><label><input type="radio" name="usage" value="gaming"> Gaming</label></div></fieldset>
+          <details class="filter-disclosure"><summary>CPU <svg class="i"><use href="#ic-down"/></svg></summary><div class="filter-checks"><label><input type="checkbox" name="cpu" value="Apple"> Apple Silicon</label><label><input type="checkbox" name="cpu" value="Intel"> Intel Core</label><label><input type="checkbox" name="cpu" value="AMD"> AMD Ryzen</label></div></details>
+          <details class="filter-disclosure"><summary>Dung lượng RAM <svg class="i"><use href="#ic-down"/></svg></summary><div class="filter-checks"><label><input type="checkbox" name="ram" value="8"> 8 GB</label><label><input type="checkbox" name="ram" value="16"> 16 GB</label><label><input type="checkbox" name="ram" value="32"> 32 GB</label></div></details>
+          <div class="filter-note"><svg class="i"><use href="#ic-sparkles"/></svg><strong>Chọn máy dễ hơn với DAT AI</strong><p>Trả lời vài câu hỏi để tìm cấu hình phù hợp.</p><button class="button button-primary button-sm" type="button" data-open-ai>Tư vấn ngay <svg class="i"><use href="#ic-arrow"/></svg></button></div>
+        </aside>
+        <div class="catalog-content">
+          <div class="catalog-tabs" role="group" aria-label="Lọc nhanh theo thương hiệu"><button type="button" class="catalog-tab active" data-brand="all">Tất cả</button><button type="button" class="catalog-tab" data-brand="Apple">Apple</button><button type="button" class="catalog-tab" data-brand="Dell">Dell</button><button type="button" class="catalog-tab" data-brand="ASUS">ASUS</button><button type="button" class="catalog-tab" data-brand="Lenovo">Lenovo</button><button type="button" class="catalog-tab" data-brand="HP">HP</button><button type="button" class="catalog-tab" data-brand="Acer">Acer</button><button type="button" class="catalog-tab" data-brand="MSI">MSI</button></div>
+          <div class="result-info"><span><strong id="productCount">12</strong> laptop phù hợp</span><span id="activeFilterText">Đang hiển thị lựa chọn nổi bật</span></div>
+          <div class="product-grid" id="productGrid" aria-live="polite"></div>
+          <div class="catalog-empty" id="catalogEmpty" hidden><svg class="i"><use href="#ic-search"/></svg><h3>Chưa có laptop phù hợp bộ lọc</h3><p>Thử mở rộng ngân sách hoặc chọn thương hiệu khác nhé.</p><button class="button button-primary" type="button" id="emptyClear">Xem lại tất cả <svg class="i"><use href="#ic-arrow"/></svg></button></div>
+          <div class="show-more-wrap"><button id="showMoreBtn" type="button" class="button button-outline-blue">Xem thêm laptop <svg class="i"><use href="#ic-down"/></svg></button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="ai-feature section" id="ai">
+    <div class="container ai-feature-inner">
+      <div class="ai-illustration" aria-hidden="true"><div class="robot-glow"></div><div class="robot-antenna"></div><div class="robot-head"><span class="robot-face"><i></i><i></i><b></b></span></div><div class="robot-body"><span>DAT</span></div><span class="robot-spark rs-one">✦</span><span class="robot-spark rs-two">✧</span></div>
+      <div class="ai-feature-copy"><span class="section-kicker">DAT AI SHOPPING ASSISTANT</span><h2>Không biết chọn máy nào?<br><em>Trợ lý DAT giúp bạn.</em></h2><p>Chia sẻ ngân sách, nhu cầu sử dụng và sở thích. Bộ gợi ý thông minh của bản demo sẽ giúp bạn khoanh vùng sản phẩm.</p><button class="button button-primary button-large" type="button" data-open-ai>Bắt đầu tư vấn <svg class="i"><use href="#ic-arrow"/></svg></button></div>
+      <div class="ai-preview"><div class="ai-preview-head"><span class="mini-bot">✦</span><span><strong>DAT Assistant</strong><small><span class="online-dot"></span> Đang hoạt động</small></span><span class="ai-preview-stars">✦ ✧</span></div><div class="chat-bubble">Bạn cần laptop cho công việc nào nhỉ?</div><div class="chat-chips"><span>Học tập</span><span>Văn phòng</span><span>Đồ hoạ</span></div><div class="chat-bubble suggestion">Để DAT đề xuất cấu hình vừa đủ, tiết kiệm hơn ✨</div></div>
+    </div>
+  </section>
+  <section class="section promotion-section">
+    <div class="container promo-grid">
+      <div class="promo promo-trade reveal"><div class="promo-glow"></div><div><span class="promo-tag">UPGRADE YOUR SETUP</span><h3>Thu cũ đổi mới.<br><em>Lên đời dễ dàng.</em></h3><p>Khám phá quy trình nâng cấp laptop theo nhu cầu.</p><button type="button" class="promo-link" data-open-ai>Tìm hiểu thêm <svg class="i"><use href="#ic-arrow"/></svg></button></div><img src="./assets/laptop.svg" alt="" loading="lazy"><span class="promo-arrow" aria-hidden="true">⇢</span></div>
+      <div class="promo promo-pay reveal"><div><span class="promo-tag">SMART SPENDING</span><h3>Trả góp linh hoạt.<br><em>Tự tin sở hữu.</em></h3><p>Tham khảo phương án thanh toán phù hợp với bạn.</p><button type="button" class="promo-link" data-demo-installment>Khám phá lựa chọn <svg class="i"><use href="#ic-arrow"/></svg></button></div><span class="promo-pay-art" aria-hidden="true">0<span>%</span></span></div>
+    </div>
+  </section>
+  <section class="section compare-section" id="compare">
+    <div class="container">
+      <div class="section-heading reveal"><div><span class="section-kicker">MAKE THE RIGHT CHOICE</span><h2>So sánh nhanh. <em>Chọn đúng máy.</em></h2><p>Đặt thông số cạnh nhau để nhìn rõ sự khác biệt trước khi quyết định.</p></div><button type="button" class="button button-outline-blue" id="compareAddBtn">Chọn sản phẩm so sánh <svg class="i"><use href="#ic-plus"/></svg></button></div>
+      <div class="compare-table-wrap" id="compareTableWrap"><div id="compareTable" class="compare-table" aria-live="polite"></div></div>
+      <p class="section-footnote">* Cấu hình, giá và so sánh trên bản thiết kế chỉ có tính minh họa.</p>
+    </div>
+  </section>
+  <section class="section services-section" id="services">
+    <div class="container">
+      <div class="section-heading reveal"><div><span class="section-kicker">MORE THAN A LAPTOP</span><h2>Dịch vụ tại <em>DAT®</em></h2><p>Hệ sinh thái hỗ trợ từ lúc chọn máy đến suốt hành trình sử dụng.</p></div><a class="section-link" href="#contact">Liên hệ dịch vụ <svg class="i"><use href="#ic-arrow"/></svg></a></div>
+      <div class="services-grid">
+        <button type="button" class="service-card reveal" data-open-ai><span class="service-icon"><svg class="i"><use href="#ic-headset"/></svg></span><span><strong>Tư vấn chọn laptop</strong><small>Đúng nhu cầu, đúng ngân sách, không lãng phí cấu hình.</small></span><svg class="i service-arrow"><use href="#ic-arrow"/></svg></button>
+        <button type="button" class="service-card reveal" data-demo-service="Nâng cấp RAM / SSD"><span class="service-icon"><svg class="i"><use href="#ic-cpu"/></svg></span><span><strong>Nâng cấp RAM / SSD</strong><small>Tối ưu khả năng đa nhiệm và tốc độ truy xuất dữ liệu.</small></span><svg class="i service-arrow"><use href="#ic-arrow"/></svg></button>
+        <button type="button" class="service-card reveal" data-demo-service="Kiểm tra và sửa chữa"><span class="service-icon"><svg class="i"><use href="#ic-wrench"/></svg></span><span><strong>Kiểm tra & sửa chữa</strong><small>Định hướng quy trình bảo dưỡng, kiểm tra thiết bị.</small></span><svg class="i service-arrow"><use href="#ic-arrow"/></svg></button>
+        <button type="button" class="service-card reveal" data-demo-service="Hỗ trợ sau bán"><span class="service-icon"><svg class="i"><use href="#ic-shield"/></svg></span><span><strong>Hỗ trợ sau bán</strong><small>Thông tin chính sách và hướng dẫn sử dụng máy.</small></span><svg class="i service-arrow"><use href="#ic-arrow"/></svg></button>
+      </div>
+    </div>
+  </section>
+  <section class="section human-section">
+    <div class="container human-grid">
+      <div class="testimonial-area">
+        <div class="small-section-title"><span class="section-kicker">THE DAT EXPERIENCE</span><h2>Mua laptop, <em>mua sự an tâm.</em></h2><p>Những tình huống tư vấn thường gặp, được tái hiện để minh họa trải nghiệm.</p></div>
+        <div id="testimonialCard" class="testimonial-card reveal"><span class="quote-mark">“</span><p id="testimonialQuote">Mình cần laptop gọn nhẹ để đi làm, nhưng vẫn phải chạy nhiều ứng dụng cùng lúc. Tính năng lọc nhanh giúp mình khoanh vùng những máy phù hợp hơn.</p><div class="testimonial-foot"><span class="avatar avatar-one">DN</span><span><strong id="testimonialName">Tình huống: nhân viên văn phòng</strong><small>Nội dung minh họa · Không phải đánh giá xác thực</small></span><div class="testimonial-controls"><button type="button" data-testimonial="-1" aria-label="Tình huống trước"><svg class="i"><use href="#ic-left"/></svg></button><button type="button" data-testimonial="1" aria-label="Tình huống sau"><svg class="i"><use href="#ic-right"/></svg></button></div></div></div>
+      </div>
+      <div class="experience-area"><div class="small-section-title"><span class="section-kicker">A FRESH WAY TO SHOP</span><h2>Không gian <em>trải nghiệm.</em></h2><p>Tinh thần showroom tối giản, công nghệ và gần gũi.</p></div><div class="showroom-gallery reveal"><div class="showroom-main"><span class="showroom-neon">DAT<span>®</span></span><span class="showroom-shelf"></span><span class="showroom-desk"></span><span class="showroom-display"><img src="./assets/laptop.svg" alt=""></span></div><div class="showroom-side showroom-one"><img src="./assets/laptop.svg" alt=""></div><div class="showroom-side showroom-two"><span>EXPLORE<br><strong>THE NEW</strong></span></div></div><p class="gallery-note">Không gian minh họa trong bản thiết kế — không phải ảnh cửa hàng thật.</p></div>
+    </div>
+  </section>
+  <section class="section editorial-section" id="articles">
+    <div class="container">
+      <div class="section-heading reveal"><div><span class="section-kicker">DAT TECH JOURNAL</span><h2>Tin công nghệ & <em>góc tư vấn.</em></h2><p>Cẩm nang chọn laptop thực tế, dễ hiểu và hữu ích.</p></div><a class="section-link" href="#articles">Khám phá kiến thức <svg class="i"><use href="#ic-arrow"/></svg></a></div>
+      <div class="editorial-grid">
+        <article class="article-card reveal"><div class="article-art article-mac"><img src="./assets/laptop.svg" alt="Minh họa laptop cho bài viết MacBook" loading="lazy"><span class="article-sticker">BUYING GUIDE</span></div><div class="article-meta">HƯỚNG DẪN · 5 PHÚT ĐỌC</div><h3>MacBook M2 hay M3: Đâu là chiếc máy hợp với bạn?</h3><p>Khám phá những yếu tố nên so sánh trước khi lên đời máy mới.</p><button type="button" class="article-link" data-article="mac">Đọc tóm tắt <svg class="i"><use href="#ic-arrow"/></svg></button></article>
+        <article class="article-card reveal"><div class="article-art article-win"><div class="windows-orb"></div><span class="article-sticker">TIPS & TRICKS</span></div><div class="article-meta">KINH NGHIỆM · 4 PHÚT ĐỌC</div><h3>6 mẹo giúp laptop Windows luôn mượt mà</h3><p>Thói quen nhỏ giúp giữ thiết bị gọn gàng và tối ưu hiệu năng.</p><button type="button" class="article-link" data-article="windows">Đọc tóm tắt <svg class="i"><use href="#ic-arrow"/></svg></button></article>
+        <article class="article-card reveal"><div class="article-art article-game"><img src="./assets/laptop.svg" alt="Minh họa laptop gaming" loading="lazy"><span class="article-sticker">TECH INSIGHTS</span></div><div class="article-meta">TƯ VẤN · 6 PHÚT ĐỌC</div><h3>Chọn laptop gaming: GPU, màn hình hay tản nhiệt?</h3><p>Đừng chỉ nhìn vào cấu hình — trải nghiệm chơi game là tổng thể.</p><button type="button" class="article-link" data-article="gaming">Đọc tóm tắt <svg class="i"><use href="#ic-arrow"/></svg></button></article>
+      </div>
+    </div>
+  </section>
+  <section class="newsletter-section"><div class="container newsletter-inner"><div class="newsletter-icon"><svg class="i"><use href="#ic-mail"/></svg></div><div><strong>Nhận tin công nghệ mới từ DAT®</strong><p>Khám phá xu hướng, cấu hình đáng chú ý và bí quyết chọn máy.</p></div><form id="newsletterForm"><label for="newsletterEmail" class="sr-only">Email của bạn</label><input type="email" id="newsletterEmail" placeholder="Nhập email của bạn..." required><button class="button button-primary" type="submit">Đăng ký <svg class="i"><use href="#ic-arrow"/></svg></button></form></div></section>
+</main>
+<footer class="footer" id="contact">
+  <div class="container footer-main"><div class="footer-brand"><a class="footer-logo" href="#top">DAT<sup>®</sup></a><span>Precision Laptop Store</span><p>Thiết kế trải nghiệm mua sắm laptop tinh gọn, thông minh và đầy cảm hứng.</p><div class="footer-social"><a href="#top" aria-label="Về đầu trang">f</a><a href="#articles" aria-label="Xem tin công nghệ">▶</a><a href="#contact" aria-label="Liên hệ">◎</a></div></div>
+    <div class="footer-column"><h4>Sản phẩm</h4><a href="#catalog" data-brand="Apple">Laptop Apple</a><a href="#catalog" data-brand="Dell">Laptop Dell</a><a href="#catalog" data-brand="ASUS">Laptop ASUS</a><a href="#catalog" data-brand="Lenovo">Laptop Lenovo</a><a href="#catalog" data-brand="MSI">Laptop Gaming</a></div>
+    <div class="footer-column"><h4>Hỗ trợ</h4><a href="#services">Tư vấn chọn máy</a><a href="#services">Nâng cấp RAM / SSD</a><a href="#compare">So sánh cấu hình</a><a href="#needs">Chọn theo nhu cầu</a><button type="button" data-open-ai>Hỏi DAT Assistant</button></div>
+    <div class="footer-column"><h4>Thông tin</h4><a href="#deals">Khuyến mãi</a><a href="#articles">Tin công nghệ</a><a href="#services">Dịch vụ</a><a href="#top">Về DAT®</a><a href="#contact">Liên hệ</a></div>
+    <div class="footer-column footer-contact"><h4>Kết nối với chúng tôi</h4><p><svg class="i"><use href="#ic-location"/></svg> TP. Hồ Chí Minh — thông tin địa chỉ minh họa</p><p><svg class="i"><use href="#ic-headset"/></svg> Kênh tư vấn: DAT Assistant (demo)</p><p><svg class="i"><use href="#ic-mail"/></svg> Đăng ký nhận tin (demo)</p><span class="footer-security"><svg class="i"><use href="#ic-shield"/></svg> Giao diện được thiết kế ưu tiên trải nghiệm</span></div>
+  </div>
+  <div class="container footer-bottom"><span>© 2026 DAT® Design Concept. Đây là bản demo giao diện, không phải website thương mại chính thức; giá và nội dung chỉ để minh hoạ.</span><a href="#top">Về đầu trang ↑</a></div>
+</footer>
+<div id="overlay" class="page-overlay" hidden></div>
+<aside id="cartDrawer" class="side-drawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle" aria-hidden="true">
+  <div class="drawer-top"><div><span class="section-kicker">YOUR SELECTION</span><h2 id="cartTitle">Giỏ hàng của bạn</h2></div><button type="button" class="icon-button" data-close aria-label="Đóng giỏ hàng"><svg class="i"><use href="#ic-close"/></svg></button></div>
+  <div id="cartItems" class="drawer-scroll"></div><div class="cart-bottom"><div class="cart-total"><span>Tạm tính</span><strong id="cartTotal">0đ</strong></div><p>Giá minh họa, chưa bao gồm các chi phí thực tế.</p><button class="button button-primary button-block" type="button" id="checkoutDemo">Tiếp tục mua hàng <svg class="i"><use href="#ic-arrow"/></svg></button></div>
+</aside>
+<aside id="aiDrawer" class="side-drawer ai-drawer" role="dialog" aria-modal="true" aria-labelledby="aiTitle" aria-hidden="true">
+  <div class="drawer-top ai-drawer-head"><div><span class="section-kicker">SMART BUYING GUIDE</span><h2 id="aiTitle"><span class="ai-status"></span> DAT Assistant</h2></div><button type="button" class="icon-button" data-close aria-label="Đóng tư vấn"><svg class="i"><use href="#ic-close"/></svg></button></div>
+  <div class="ai-chat-caption">Trợ lý gợi ý theo quy tắc sản phẩm có sẵn · không kết nối AI trực tuyến</div>
+  <div id="aiMessages" class="ai-messages" role="log" aria-live="polite"></div>
+  <div class="ai-chat-bottom"><div class="ai-quick-choices" id="aiQuickChoices"><button type="button" data-ai-prompt="Laptop cho sinh viên dưới 20 triệu">🎓 Học tập</button><button type="button" data-ai-prompt="Laptop văn phòng mỏng nhẹ">💼 Văn phòng</button><button type="button" data-ai-prompt="Laptop đồ hoạ 25 triệu">🎨 Đồ họa</button><button type="button" data-ai-prompt="Laptop gaming RTX">🎮 Gaming</button></div><form id="aiForm" class="ai-input"><label class="sr-only" for="aiUserInput">Nhắn cho DAT Assistant</label><input id="aiUserInput" placeholder="Ví dụ: Laptop học tập dưới 20 triệu" maxlength="260" autocomplete="off"><button type="submit" aria-label="Gửi yêu cầu"><svg class="i"><use href="#ic-send"/></svg></button></form><small class="ai-disclaimer">Gợi ý mô phỏng để trải nghiệm giao diện · không thay thế tư vấn thực tế.</small></div>
+</aside>
+<dialog class="product-dialog" id="productDialog" aria-labelledby="dialogTitle"><button class="dialog-close icon-button" type="button" id="dialogClose" aria-label="Đóng"><svg class="i"><use href="#ic-close"/></svg></button><div id="productDialogBody"></div></dialog>
+<dialog class="info-dialog" id="infoDialog" aria-labelledby="infoTitle"><button class="dialog-close icon-button" type="button" id="infoClose" aria-label="Đóng"><svg class="i"><use href="#ic-close"/></svg></button><div class="info-dialog-body"><span class="section-kicker">DAT® DESIGN CONCEPT</span><h2 id="infoTitle">Thông tin minh họa</h2><p id="infoText"></p><button type="button" class="button button-primary" id="infoConfirm">Đã hiểu <svg class="i"><use href="#ic-check"/></svg></button></div></dialog>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<button class="floating-ai" id="floatingAi" type="button" data-open-ai aria-label="Mở DAT Assistant"><span class="float-bot">✦</span><span class="floating-label"><strong>Trợ lý AI DAT</strong><small>Bạn cần mua laptop gì?</small></span><span class="floating-pulse"></span></button>
+<button class="back-to-top" id="backToTop" type="button" aria-label="Lên đầu trang"><svg class="i"><use href="#ic-arrow"/></svg></button>
+</body>
+</html>

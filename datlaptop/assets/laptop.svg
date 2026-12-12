@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="630" viewBox="0 0 960 630" fill="none" role="img" aria-labelledby="title desc">
+<title id="title">Laptop premium với màn hình ánh sáng xanh</title>
+<desc id="desc">Minh họa vector máy tính xách tay mở, thân kim loại và màn hình xanh tím</desc>
+<defs>
+<linearGradient id="frame" x1="160" y1="65" x2="778" y2="468" gradientUnits="userSpaceOnUse"><stop stop-color="#6c7c95"/><stop offset=".19" stop-color="#101c37"/><stop offset=".64" stop-color="#27395b"/><stop offset="1" stop-color="#071022"/></linearGradient>
+<linearGradient id="bezel" x1="192" y1="95" x2="749" y2="449" gradientUnits="userSpaceOnUse"><stop stop-color="#090f22"/><stop offset=".65" stop-color="#15182a"/><stop offset="1" stop-color="#010715"/></linearGradient>
+<radialGradient id="display" cx="0" cy="0" r="1" gradientTransform="translate(501 331) rotate(137) scale(390 430)" gradientUnits="userSpaceOnUse"><stop stop-color="#338cf3"/><stop offset=".3" stop-color="#102b75"/><stop offset=".64" stop-color="#091342"/><stop offset="1" stop-color="#070c23"/></radialGradient>
+<linearGradient id="wave1" x1="248" y1="381" x2="681" y2="169" gradientUnits="userSpaceOnUse"><stop stop-color="#2ff2ff"/><stop offset=".18" stop-color="#1877fc"/><stop offset=".5" stop-color="#8f9fff"/><stop offset=".8" stop-color="#0d48dc"/><stop offset="1" stop-color="#0a2261"/></linearGradient>
+<linearGradient id="wave2" x1="299" y1="195" x2="666" y2="395" gradientUnits="userSpaceOnUse"><stop stop-color="#121c6e"/><stop offset=".28" stop-color="#167bf8"/><stop offset=".6" stop-color="#76adff"/><stop offset="1" stop-color="#030c40"/></linearGradient>
+<linearGradient id="metal" x1="159" y1="458" x2="825" y2="539" gradientUnits="userSpaceOnUse"><stop stop-color="#eff8ff"/><stop offset=".19" stop-color="#a5b4d3"/><stop offset=".5" stop-color="#ebf1fd"/><stop offset=".79" stop-color="#5d728f"/><stop offset="1" stop-color="#d6e4f5"/></linearGradient>
+<linearGradient id="base" x1="430" y1="460" x2="450" y2="554" gradientUnits="userSpaceOnUse"><stop stop-color="#f6fbff"/><stop offset=".4" stop-color="#a4b8d7"/><stop offset=".7" stop-color="#566b87"/><stop offset="1" stop-color="#25354d"/></linearGradient>
+<pattern id="keys" width="31" height="17" patternUnits="userSpaceOnUse"><rect x="3" y="2" width="25" height="12" rx="3" fill="#536580" stroke="#b5c4d9" stroke-opacity=".75" stroke-width=".65"/></pattern>
+<filter id="shadow" x="0" y="0" width="960" height="630" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="16"/></filter>
+<filter id="sheen" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+<clipPath id="screenClip"><rect x="212" y="112" width="552" height="340" rx="4"/></clipPath>
+</defs>
+<ellipse cx="481" cy="566" rx="366" ry="37" fill="#008cff" fill-opacity=".36" filter="url(#shadow)"/>
+<ellipse cx="483" cy="565" rx="323" ry="15" fill="#83b5ff" fill-opacity=".33" filter="url(#sheen)"/>
+<g transform="translate(-6 -1) rotate(-3 480 330)">
+<path d="M208 77Q205 65 220 64L764 64Q779 64 778 79L790 463 204 463 208 77Z" fill="url(#frame)" stroke="#98b0ce" stroke-width="3"/>
+<rect x="221" y="85" width="543" height="365" rx="7" fill="url(#bezel)" stroke="#6a7a98" stroke-width="2"/>
+<g clip-path="url(#screenClip)">
+<rect x="212" y="112" width="552" height="340" fill="url(#display)"/>
+<circle cx="556" cy="222" r="163" fill="#3162d6" fill-opacity=".3" filter="url(#sheen)"/>
+<path d="M205 400C307 358 385 253 466 255C546 256 550 352 649 322C706 303 741 251 795 181L797 469H194L205 400Z" fill="#080d31"/>
+<path d="M212 410C306 403 391 301 477 250C584 187 688 195 785 122C739 264 675 298 585 324C472 357 401 344 309 431L212 455V410Z" fill="url(#wave1)" opacity=".96"/>
+<path d="M212 197C292 174 335 215 386 274C430 322 503 316 577 260C648 205 694 150 765 145V223C676 214 661 302 592 340C518 382 441 370 395 339C329 295 282 253 212 286V197Z" fill="url(#wave2)" opacity=".9"/>
+<path d="M271 458C368 347 423 377 502 350C602 316 648 281 772 273" stroke="#9ce6ff" stroke-opacity=".8" stroke-width="2"/>
+<path d="M212 342C317 275 381 276 439 303C542 350 637 180 764 198" stroke="#e5f4ff" stroke-opacity=".45" stroke-width="2"/>
+<path d="M212 111H764V452H212" fill="url(#display)" fill-opacity=".06"/>
+</g>
+<circle cx="486" cy="73" r="3" fill="#536989"/>
+<path d="M197 464L791 464 870 530Q877 539 860 542H119Q106 541 113 533L197 464Z" fill="url(#metal)" stroke="#cdd9e9" stroke-width="2"/>
+<path d="M220 472H767L824 523H162L220 472Z" fill="url(#base)"/>
+<path d="M241 476H752L796 515H201L241 476Z" fill="url(#keys)" opacity=".92"/>
+<path d="M423 522H579L563 538H437L423 522Z" fill="#758ba8" stroke="#c4d0e0" stroke-width="1"/>
+<path d="M111 537Q200 551 490 552Q765 553 874 537L859 551Q480 571 122 552L111 537Z" fill="#647b99"/>
+<path d="M112 537Q475 553 871 537" stroke="#f1f8ff" stroke-opacity=".9" stroke-width="3"/>
+<path d="M223 82H754" stroke="#9bb5d8" stroke-opacity=".45"/>
+</g>
+</svg>

@@ -9,6 +9,7 @@ on:
       - hungmobile/**
       - hungmobile-html/**
       - hungmobile-from-source/**
+      - datlaptop/**
       - .github/workflows/deploy-pages.yml
   workflow_dispatch:
 
@@ -34,11 +35,16 @@ jobs:
           cp -R hungmobile _site/hungmobile
           cp -R hungmobile-html _site/hungmobile-html
           cp -R hungmobile-from-source _site/hungmobile-from-source
+          cp -R datlaptop _site/datlaptop
           touch _site/.nojekyll
           test -s _site/tatra/index.html
           test -s _site/hungmobile/index.html
           test -s _site/hungmobile-html/index.html
           test -s _site/hungmobile-from-source/index.html
+          test -s _site/datlaptop/index.html
+          test -s _site/datlaptop/styles.css
+          test -s _site/datlaptop/app.js
+          test -s _site/datlaptop/assets/laptop.svg
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
