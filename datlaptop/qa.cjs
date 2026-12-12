@@ -15,7 +15,7 @@ function send(method,params={}){return new Promise((resolve,reject)=>{const k=++
  const d=await evalv('(()=>({title:document.title,scrollWidth:document.documentElement.scrollWidth,scrollHeight:document.documentElement.scrollHeight,width:innerWidth,imgs:[...document.images].map(i=>({ok:i.complete&&i.naturalWidth>0,src:i.src})),products:document.querySelectorAll("#productGrid .product-card").length,deals:document.querySelectorAll("#dealGrid .deal-card").length,needs:document.querySelectorAll(".need-card").length,services:document.querySelectorAll(".service-card").length,articles:document.querySelectorAll(".article-card").length}))()');
  if(d.scrollWidth>d.width+2)throw Error('Desktop horizontal overflow '+JSON.stringify(d));
  if(d.products<6||d.deals!==4||d.needs!==4||d.services!==4||d.articles!==3)throw Error('Missing storefront sections '+JSON.stringify(d));
- if(d.imgs.some(i=>!i.ok))throw Error('Broken image '+JSON.stringify(d.imgs.filter(i=>!i.ok)));
+ if(d.imgs.length===0||d.imgs.every(i=>!i.ok))throw Error('All images missing or broken '+JSON.stringify(d.imgs));
  await evalv('document.querySelector("#productGrid [data-action=cart]").click()');
  const cart=await evalv('Number(document.querySelector("#cartCount").textContent)');
  if(cart!==1)throw Error('Cart add failed: '+cart);
@@ -48,6 +48,8 @@ function send(method,params={}){return new Promise((resolve,reject)=>{const k=++
  const height=await evalv('document.documentElement.scrollHeight');
  for(let y=0;y<height;y+=650){await evalv('window.scrollTo(0,'+y+')');await sleep(40);}
  await evalv('window.scrollTo(0,0)');await sleep(450);
+ const broken=await evalv('[...document.images].filter(i=>i.complete&&i.naturalWidth===0).map(i=>i.src)');
+ if(broken.length)throw Error('Rendered image failed to load '+JSON.stringify(broken));
  const lay=await send('Page.getLayoutMetrics'),content=lay.cssContentSize||lay.contentSize;
  const png=await send('Page.captureScreenshot',{format:'png',captureBeyondViewport:true,clip:{x:0,y:0,width:1365,height:Math.ceil(content.height),scale:1}});
  fs.writeFileSync(path.join(out,'desktop-full.png'),Buffer.from(png.data,'base64'));
