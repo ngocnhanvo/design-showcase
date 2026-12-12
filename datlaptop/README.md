@@ -23,3 +23,7 @@ Use the catalog filters, search, compare buttons, cart controls and floating DAT
 - SVG hardware artwork, the showroom illustration and demo customer situations are not real evidence of a specific store, device or customer.
 - Remote Google Fonts are optional; the fallback font stack keeps the UI readable offline.
 - Intended for long full-page browsing on desktop and mobile. Accessibility includes labels, native dialog elements, keyboard ESC, logical navigation, and prefers-reduced-motion.
+
+## QA
+
+Run with Node 22+ and an installed Google Chrome: `node qa.cjs https://ngocnhanvo.github.io/design-showcase/datlaptop/ ./qa-output`. The script uses an isolated headless Chrome profile and the built-in Chrome DevTools Protocol; it checks desktop/mobile overflow, all homepage sections, product interactions and saves full-length screenshots.
