@@ -14,6 +14,8 @@ function send(method,params={}){return new Promise((resolve,reject)=>{const k=++
 
  const d=await evalv('(()=>({title:document.title,scrollWidth:document.documentElement.scrollWidth,scrollHeight:document.documentElement.scrollHeight,width:innerWidth,imgs:[...document.images].map(i=>({ok:i.complete&&i.naturalWidth>0,src:i.src})),products:document.querySelectorAll("#productGrid .product-card").length,deals:document.querySelectorAll("#dealGrid .deal-card").length,needs:document.querySelectorAll(".need-card").length,services:document.querySelectorAll(".service-card").length,articles:document.querySelectorAll(".article-card").length}))()');
  if(d.scrollWidth>d.width+2)throw Error('Desktop horizontal overflow '+JSON.stringify(d));
+ const desktopMenu=await evalv('getComputedStyle(document.querySelector("#mobileMenuToggle")).display');
+ if(desktopMenu!=="none")throw Error('Mobile menu toggle incorrectly visible on desktop: '+desktopMenu);
  if(d.products<6||d.deals!==4||d.needs!==4||d.services!==4||d.articles!==3)throw Error('Missing storefront sections '+JSON.stringify(d));
  if(d.imgs.length===0||d.imgs.every(i=>!i.ok))throw Error('All images missing or broken '+JSON.stringify(d.imgs));
  await evalv('document.querySelector("#productGrid [data-action=cart]").click()');
