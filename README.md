@@ -10,3 +10,4 @@ These are not official production websites of the brands shown.
 
 Deployed with GitHub Pages Actions. No private Design RAG data is included.
 - [DAT® Precision Laptop Store, modern interactive HTML concept](datlaptop/)
+- [Mùa Vàng – Hành trình của hạt (Full Width)](mua-vang/) — independent homepage concept based on public muavang.com content.
