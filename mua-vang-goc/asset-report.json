@@ -3,82 +3,12 @@
   "source_sha256": "f5d0849306623d421c47b89dba0f43e088c75fd95bed51d0e7ed20f7b3a17cc2",
   "images": 86,
   "resources": 146,
-  "available": 89,
+  "available": 103,
   "failed": [
-    {
-      "url": "https://muavang.com/upload/khac/dathongbaobct-1489.png",
-      "type": "image",
-      "reason": "The read operation timed out"
-    },
     {
       "url": "https://muavang.com/upload/khac/1php-0132.png",
       "type": "image",
       "reason": "cannot identify image file <_io.BytesIO object at 0x7f5e130cd490>"
-    },
-    {
-      "url": "https://muavang.com/upload/hinhanh/dsc9333-1755.jpg",
-      "type": "image",
-      "reason": "The read operation timed out"
-    },
-    {
-      "url": "https://muavang.com/upload/hinhanh/dsc2525-4852.JPG",
-      "type": "image",
-      "reason": "The read operation timed out"
-    },
-    {
-      "url": "https://muavang.com/upload/hinhanh/20200131093312-3121-9570.jpg",
-      "type": "image",
-      "reason": "The read operation timed out"
-    },
-    {
-      "url": "https://muavang.com/upload/hinhanh/dsc0751-8224.JPG",
-      "type": "image",
-      "reason": "The read operation timed out"
-    },
-    {
-      "url": "https://muavang.com/upload/hinhanh/20200113165745-6980.jpg",
-      "type": "image",
-      "reason": "The read operation timed out"
-    },
-    {
-      "url": "https://muavang.com/upload/hinhanh/img2521-8480.jpg",
-      "type": "image",
-      "reason": "<urlopen error _ssl.c:994: The handshake operation timed out>"
-    },
-    {
-      "url": "https://muavang.com/upload/hinhanh/dsc2157-3190.jpg",
-      "type": "image",
-      "reason": "The read operation timed out"
-    },
-    {
-      "url": "https://muavang.com/upload/hinhanh/img0030-8297.jpg",
-      "type": "image",
-      "reason": "The read operation timed out"
-    },
-    {
-      "url": "https://muavang.com/upload/hinhanh/img2499-1742.jpg",
-      "type": "image",
-      "reason": "The read operation timed out"
-    },
-    {
-      "url": "https://muavang.com/upload/hinhanh/20200131093117-9585-0805.jpg",
-      "type": "image",
-      "reason": "The read operation timed out"
-    },
-    {
-      "url": "https://muavang.com/upload/hinhanh/20200131081805-9012-5066.jpg",
-      "type": "image",
-      "reason": "The read operation timed out"
-    },
-    {
-      "url": "https://muavang.com/upload/hinhanh/dscn2626-3477.JPG",
-      "type": "image",
-      "reason": "The read operation timed out"
-    },
-    {
-      "url": "https://muavang.com/upload/sanpham/.jpg3247_275x220.jpeg",
-      "type": "image",
-      "reason": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
       "url": "https://muavang.com/thumb/290x195/1/upload/news/imgt0004-2586.jpg",
@@ -293,5 +223,64 @@
   ],
   "categories": 9,
   "banner_count": 16,
-  "scope": "Homepage visual-only; links open original, form/search disabled; no tracking or reCAPTCHA; video thumbnail links to original YouTube video."
+  "scope": "Homepage visual-only; links open original, form/search disabled; no tracking or reCAPTCHA; video thumbnail links to original YouTube video.",
+  "recovered": [
+    {
+      "url": "https://muavang.com/upload/khac/dathongbaobct-1489.png",
+      "previous_error": "The read operation timed out"
+    },
+    {
+      "url": "https://muavang.com/upload/hinhanh/dsc9333-1755.jpg",
+      "previous_error": "The read operation timed out"
+    },
+    {
+      "url": "https://muavang.com/upload/hinhanh/dsc2525-4852.JPG",
+      "previous_error": "The read operation timed out"
+    },
+    {
+      "url": "https://muavang.com/upload/hinhanh/20200131093312-3121-9570.jpg",
+      "previous_error": "The read operation timed out"
+    },
+    {
+      "url": "https://muavang.com/upload/hinhanh/dsc0751-8224.JPG",
+      "previous_error": "The read operation timed out"
+    },
+    {
+      "url": "https://muavang.com/upload/hinhanh/20200113165745-6980.jpg",
+      "previous_error": "The read operation timed out"
+    },
+    {
+      "url": "https://muavang.com/upload/hinhanh/img2521-8480.jpg",
+      "previous_error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "url": "https://muavang.com/upload/hinhanh/dsc2157-3190.jpg",
+      "previous_error": "The read operation timed out"
+    },
+    {
+      "url": "https://muavang.com/upload/hinhanh/img0030-8297.jpg",
+      "previous_error": "The read operation timed out"
+    },
+    {
+      "url": "https://muavang.com/upload/hinhanh/img2499-1742.jpg",
+      "previous_error": "The read operation timed out"
+    },
+    {
+      "url": "https://muavang.com/upload/hinhanh/20200131093117-9585-0805.jpg",
+      "previous_error": "The read operation timed out"
+    },
+    {
+      "url": "https://muavang.com/upload/hinhanh/20200131081805-9012-5066.jpg",
+      "previous_error": "The read operation timed out"
+    },
+    {
+      "url": "https://muavang.com/upload/hinhanh/dscn2626-3477.JPG",
+      "previous_error": "The read operation timed out"
+    },
+    {
+      "url": "https://muavang.com/upload/sanpham/.jpg3247_275x220.jpeg",
+      "previous_error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    }
+  ],
+  "notes": "Recovered timeout images on a second read; all 16 banners now have their original images. Remaining unavailable image slots use local notfound.svg. Original image filenames preserved within hashed local asset names."
 }
