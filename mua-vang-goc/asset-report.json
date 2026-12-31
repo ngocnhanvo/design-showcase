@@ -1,0 +1,297 @@
+{
+  "source": "https://muavang.com/",
+  "source_sha256": "f5d0849306623d421c47b89dba0f43e088c75fd95bed51d0e7ed20f7b3a17cc2",
+  "images": 86,
+  "resources": 146,
+  "available": 89,
+  "failed": [
+    {
+      "url": "https://muavang.com/upload/khac/dathongbaobct-1489.png",
+      "type": "image",
+      "reason": "The read operation timed out"
+    },
+    {
+      "url": "https://muavang.com/upload/khac/1php-0132.png",
+      "type": "image",
+      "reason": "cannot identify image file <_io.BytesIO object at 0x7f5e130cd490>"
+    },
+    {
+      "url": "https://muavang.com/upload/hinhanh/dsc9333-1755.jpg",
+      "type": "image",
+      "reason": "The read operation timed out"
+    },
+    {
+      "url": "https://muavang.com/upload/hinhanh/dsc2525-4852.JPG",
+      "type": "image",
+      "reason": "The read operation timed out"
+    },
+    {
+      "url": "https://muavang.com/upload/hinhanh/20200131093312-3121-9570.jpg",
+      "type": "image",
+      "reason": "The read operation timed out"
+    },
+    {
+      "url": "https://muavang.com/upload/hinhanh/dsc0751-8224.JPG",
+      "type": "image",
+      "reason": "The read operation timed out"
+    },
+    {
+      "url": "https://muavang.com/upload/hinhanh/20200113165745-6980.jpg",
+      "type": "image",
+      "reason": "The read operation timed out"
+    },
+    {
+      "url": "https://muavang.com/upload/hinhanh/img2521-8480.jpg",
+      "type": "image",
+      "reason": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "url": "https://muavang.com/upload/hinhanh/dsc2157-3190.jpg",
+      "type": "image",
+      "reason": "The read operation timed out"
+    },
+    {
+      "url": "https://muavang.com/upload/hinhanh/img0030-8297.jpg",
+      "type": "image",
+      "reason": "The read operation timed out"
+    },
+    {
+      "url": "https://muavang.com/upload/hinhanh/img2499-1742.jpg",
+      "type": "image",
+      "reason": "The read operation timed out"
+    },
+    {
+      "url": "https://muavang.com/upload/hinhanh/20200131093117-9585-0805.jpg",
+      "type": "image",
+      "reason": "The read operation timed out"
+    },
+    {
+      "url": "https://muavang.com/upload/hinhanh/20200131081805-9012-5066.jpg",
+      "type": "image",
+      "reason": "The read operation timed out"
+    },
+    {
+      "url": "https://muavang.com/upload/hinhanh/dscn2626-3477.JPG",
+      "type": "image",
+      "reason": "The read operation timed out"
+    },
+    {
+      "url": "https://muavang.com/upload/sanpham/.jpg3247_275x220.jpeg",
+      "type": "image",
+      "reason": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "url": "https://muavang.com/thumb/290x195/1/upload/news/imgt0004-2586.jpg",
+      "type": "image",
+      "reason": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "url": "https://muavang.com/thumb/290x195/1/upload/news/imgg0002-2372.jpg",
+      "type": "image",
+      "reason": "not image text/html"
+    },
+    {
+      "url": "https://muavang.com/thumb/290x195/1/upload/news/b8128c590433f96da022-5746.jpg",
+      "type": "image",
+      "reason": "not image text/html"
+    },
+    {
+      "url": "https://muavang.com/thumb/290x195/1/upload/news/cai-thia-song-long-f1-002-9021.jpg",
+      "type": "image",
+      "reason": "The read operation timed out"
+    },
+    {
+      "url": "https://muavang.com/thumb/290x195/1/upload/news/1img0007-6212.jpg",
+      "type": "image",
+      "reason": "not image text/html"
+    },
+    {
+      "url": "https://muavang.com/thumb/290x195/1/upload/news/gggimg0004-8655.jpg",
+      "type": "image",
+      "reason": "not image text/html"
+    },
+    {
+      "url": "https://muavang.com/thumb/290x195/1/upload/news/imghhh0011-2473.jpg",
+      "type": "image",
+      "reason": "not image text/html"
+    },
+    {
+      "url": "https://muavang.com/thumb/290x195/1/upload/news/img0003jvvpg-2653.jpg",
+      "type": "image",
+      "reason": "not image text/html"
+    },
+    {
+      "url": "https://muavang.com/thumb/290x195/1/upload/news/img0003-0283.jpg",
+      "type": "image",
+      "reason": "not image text/html"
+    },
+    {
+      "url": "https://muavang.com/thumb/290x195/1/upload/news/imgy0004-2791.jpg",
+      "type": "image",
+      "reason": "not image text/html"
+    },
+    {
+      "url": "https://muavang.com/thumb/290x195/1/upload/news/img08005-3681.jpg",
+      "type": "image",
+      "reason": "The read operation timed out"
+    },
+    {
+      "url": "https://muavang.com/thumb/290x195/1/upload/news/hapkido-0754.jpg",
+      "type": "image",
+      "reason": "The read operation timed out"
+    },
+    {
+      "url": "https://muavang.com/thumb/290x195/1/upload/news/d046ce7cf21f0f41560e-3194.jpg",
+      "type": "image",
+      "reason": "not image text/html"
+    },
+    {
+      "url": "https://muavang.com/thumb/290x195/1/upload/news/imssg0003-7754.jpg",
+      "type": "image",
+      "reason": "not image text/html"
+    },
+    {
+      "url": "https://muavang.com/thumb/290x195/1/upload/news/ifmg0014-6197.jpg",
+      "type": "image",
+      "reason": "not image text/html"
+    },
+    {
+      "url": "https://muavang.com/thumb/290x195/1/upload/news/imdg0002-8720.jpg",
+      "type": "image",
+      "reason": "not image text/html"
+    },
+    {
+      "url": "https://muavang.com/thumb/290x195/1/upload/news/eimg0007-9676.jpg",
+      "type": "image",
+      "reason": "not image text/html"
+    },
+    {
+      "url": "https://muavang.com/thumb/290x195/1/upload/news/im6g0008-7735.jpg",
+      "type": "image",
+      "reason": "not image text/html"
+    },
+    {
+      "url": "https://muavang.com/thumb/290x195/1/upload/news/imddg0001-9725.jpg",
+      "type": "image",
+      "reason": "The read operation timed out"
+    },
+    {
+      "url": "https://muavang.com/thumb/290x195/1/upload/news/img-5759.jpg",
+      "type": "image",
+      "reason": "not image text/html"
+    },
+    {
+      "url": "https://muavang.com/thumb/290x195/1/upload/news/thienthanh-3127.jpg",
+      "type": "image",
+      "reason": "The read operation timed out"
+    },
+    {
+      "url": "https://muavang.com/thumb/290x195/1/upload/news/img06006-3170.jpg",
+      "type": "image",
+      "reason": "not image text/html"
+    },
+    {
+      "url": "https://muavang.com/thumb/290x195/1/upload/news/imrrrg0006-2901.jpg",
+      "type": "image",
+      "reason": "not image text/html"
+    },
+    {
+      "url": "https://muavang.com/thumb/290x195/1/upload/news/ijjjmg0007-1484.jpg",
+      "type": "image",
+      "reason": "not image text/html"
+    },
+    {
+      "url": "https://muavang.com/thumb/280x360/1/upload/news/bonsai-6748.jpg",
+      "type": "image",
+      "reason": "not image text/html"
+    },
+    {
+      "url": "https://muavang.com/thumb/280x360/1/upload/news/5632images10433853trienkhai-1408.gif",
+      "type": "image",
+      "reason": "not image text/html"
+    },
+    {
+      "url": "https://muavang.com/thumb/280x360/1/upload/news/bo-tieu-chi-xay-dung-nong-thon-moi-8076.jpg",
+      "type": "image",
+      "reason": "The read operation timed out"
+    },
+    {
+      "url": "https://muavang.com/thumb/280x360/1/upload/news/944283992294376250013768001243301845925888n-9118.jpg",
+      "type": "image",
+      "reason": "not image text/html"
+    },
+    {
+      "url": "https://muavang.com/images/i_pass.png",
+      "type": "image",
+      "reason": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "url": "https://muavang.com/images/i_tinkhac.png",
+      "type": "image",
+      "reason": "not image text/html"
+    },
+    {
+      "url": "https://muavang.com/images/next_xam.png",
+      "type": "image",
+      "reason": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+    },
+    {
+      "url": "https://muavang.com/images/bg-caption.png",
+      "type": "image",
+      "reason": "The read operation timed out"
+    },
+    {
+      "url": "https://muavang.com/webfonts/fa-brands-400.eot#iefix",
+      "type": "font",
+      "reason": "not font"
+    },
+    {
+      "url": "https://muavang.com/webfonts/fa-brands-400.svg#fontawesome",
+      "type": "image",
+      "reason": "cannot identify image file <_io.BytesIO object at 0x7f5e130ed850>"
+    },
+    {
+      "url": "https://muavang.com/webfonts/fa-duotone-900.eot#iefix",
+      "type": "font",
+      "reason": "not font"
+    },
+    {
+      "url": "https://muavang.com/webfonts/fa-duotone-900.svg#fontawesome",
+      "type": "image",
+      "reason": "The read operation timed out"
+    },
+    {
+      "url": "https://muavang.com/webfonts/fa-light-300.eot#iefix",
+      "type": "font",
+      "reason": "not font"
+    },
+    {
+      "url": "https://muavang.com/webfonts/fa-light-300.svg#fontawesome",
+      "type": "image",
+      "reason": "cannot identify image file <_io.BytesIO object at 0x7f5e105476f0>"
+    },
+    {
+      "url": "https://muavang.com/webfonts/fa-regular-400.eot#iefix",
+      "type": "font",
+      "reason": "not font"
+    },
+    {
+      "url": "https://muavang.com/webfonts/fa-regular-400.svg#fontawesome",
+      "type": "image",
+      "reason": "cannot identify image file <_io.BytesIO object at 0x7f5e130e9260>"
+    },
+    {
+      "url": "https://muavang.com/webfonts/fa-solid-900.eot#iefix",
+      "type": "font",
+      "reason": "not font"
+    },
+    {
+      "url": "https://muavang.com/webfonts/fa-solid-900.svg#fontawesome",
+      "type": "image",
+      "reason": "cannot identify image file <_io.BytesIO object at 0x7f5e10547a60>"
+    }
+  ],
+  "categories": 9,
+  "banner_count": 16,
+  "scope": "Homepage visual-only; links open original, form/search disabled; no tracking or reCAPTCHA; video thumbnail links to original YouTube video."
+}
