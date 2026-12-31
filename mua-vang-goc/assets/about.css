@@ -1,0 +1,68 @@
+/* About-only layout: inherited original Mùa Vàng type, colors and shared shell. */
+.mv-about { --about-green:#0f6838; --about-line:#dcded8; padding:30px 15px 55px; color:#333; font-family:body,sans-serif; font-size:15px; line-height:1.7; }
+.mv-about *, .mv-about *::before, .mv-about *::after { box-sizing:border-box; }
+.about-wrap { max-width:1200px; margin:auto; }
+.about-breadcrumb { display:flex; gap:9px; align-items:center; font-size:13px; margin:0 0 18px; color:#666; }
+.about-breadcrumb a { color:var(--about-green); text-decoration:none; }
+.about-breadcrumb a:hover { text-decoration:underline; }
+.about-heading { color:var(--about-green); font:normal 36px/1.35 utm-as,body,sans-serif; text-align:center; position:relative; padding:0 0 17px; margin:0 0 26px; }
+.about-heading::after { content:""; position:absolute; left:50%; transform:translateX(-50%); bottom:0; width:min(314px,100%); height:33px; background:url("25f9276d23-gach_d.png") center bottom/contain no-repeat; pointer-events:none; }
+.mv-about h2:not(.about-heading), .mv-about h3 { font-family:tieude,body,sans-serif; font-weight:normal; color:var(--about-green); line-height:1.4; margin:0 0 9px; font-size:19px; }
+.mv-about p { margin:0 0 12px; }
+.mv-about p:last-child { margin-bottom:0; }
+.mv-about figure { margin:0; min-width:0; }
+.mv-about img { max-width:100%; display:block; height:auto; }
+.about-intro { display:grid; grid-template-columns:1fr 0.85fr; gap:40px; align-items:center; }
+.about-intro h2#company-title { font-size:26px; margin-bottom:15px; }
+.about-intro figure img { width:100%; max-height:335px; object-fit:cover; object-position:center; }
+.about-intro figcaption { text-align:center; color:#666; font-size:13px; margin:6px 0 0; }
+.about-purpose { display:grid; grid-template-columns:1fr 1fr; margin:30px 0 0; background:#f4f7f0; border-left:4px solid var(--about-green); padding:22px 25px; gap:28px; }
+.about-purpose > div + div { border-left:1px solid #c9d8c6; padding-left:28px; }
+.about-section { margin:40px 0 0; }
+.about-values { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:32px; text-align:center; }
+.about-values img { width:94px; height:94px; object-fit:contain; margin:0 auto 12px; }
+.about-values h3 { font-size:18px; }
+.about-person { display:grid; grid-template-columns:140px minmax(0,1fr); gap:25px; align-items:start; padding:20px 0; border-bottom:1px dashed var(--about-line); }
+.about-person:first-of-type { padding-top:0; }
+.about-person:last-of-type { border:0; padding-bottom:0; }
+.about-person figure { width:140px; height:160px; background:#f4f4ef; border:1px solid #e2e4db; display:flex; align-items:center; justify-content:center; overflow:hidden; }
+.about-person figure img { width:100%; height:100%; object-fit:contain; }
+.mv-about .about-role { color:#666; font-family:tieude,body,sans-serif; margin:-3px 0 8px; font-size:14px; }
+.about-timeline { list-style:none; padding:0; margin:0; }
+.about-timeline > li { position:relative; display:grid; grid-template-columns:118px minmax(0,1fr); gap:24px; margin:0; }
+.about-year { color:var(--about-green); font-family:tieude,body,sans-serif; font-size:16px; text-align:right; padding:6px 0; }
+.about-timeline > li article { border-left:2px solid #a6c6a7; position:relative; display:grid; grid-template-columns:220px minmax(0,1fr); gap:23px; padding:0 0 26px 24px; align-items:start; }
+.about-timeline > li article::before { content:""; position:absolute; left:-7px; top:12px; width:12px; height:12px; background:#e4dc04; border:2px solid var(--about-green); border-radius:50%; }
+.about-timeline > li:last-child article { padding-bottom:0; }
+.about-timeline figure img { width:220px; height:180px; object-fit:contain; background:#f5f6f1; border:1px solid #e2e4db; }
+.about-timeline article h3 { margin-top:4px; }
+@media(max-width:768px) {
+ .mv-about { padding:22px 15px 40px; font-size:14px; }
+ .about-heading { font-size:30px; margin-bottom:20px; }
+ .about-intro { grid-template-columns:1fr; gap:18px; }
+ .about-intro h2#company-title { font-size:23px; }
+ .about-intro figure img { max-height:360px; }
+ .about-purpose { gap:17px; padding:18px; }
+ .about-purpose > div + div { padding-left:17px; }
+ .about-values { gap:18px; }
+ .about-values img { width:72px; height:72px; }
+ .about-person { grid-template-columns:118px minmax(0,1fr); gap:16px; }
+ .about-person figure { width:118px; height:145px; }
+ .about-timeline > li { grid-template-columns:95px minmax(0,1fr); gap:15px; }
+ .about-timeline > li article { grid-template-columns:160px minmax(0,1fr); gap:15px; padding-left:18px; }
+ .about-timeline figure img { width:160px; height:140px; }
+}
+@media(max-width:520px) {
+ .about-purpose,.about-values { grid-template-columns:1fr; }
+ .about-purpose > div + div { border-left:0; border-top:1px solid #c9d8c6; padding:15px 0 0; }
+ .about-values { gap:24px; }
+ .about-values article { padding:0 5px; }
+ .about-person { grid-template-columns:95px minmax(0,1fr); gap:13px; }
+ .about-person figure { width:95px; height:119px; }
+ .about-timeline > li { display:block; padding-left:16px; border-left:2px solid #a6c6a7; margin-left:6px; }
+ .about-year { text-align:left; position:relative; padding:0 0 9px; }
+ .about-year::before { content:""; position:absolute; width:12px;height:12px; border:2px solid var(--about-green); background:#e4dc04; border-radius:50%; left:-23px; top:6px; }
+ .about-timeline > li article { grid-template-columns:1fr; border:0; padding:0 0 24px; gap:10px; }
+ .about-timeline > li article::before { display:none; }
+ .about-timeline figure img { width:min(235px,100%); height:auto; max-height:205px; }
+}

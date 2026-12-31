@@ -1,0 +1,86 @@
+{
+  "type": "static review mockup only",
+  "design_baseline": "mua-vang-goc/index.html @ 14653fb9dd318eed02da30c16b63ee41cc86e3cb",
+  "content_source": "https://bachthao.com/gioi-thieu/",
+  "content_policy": "Faithful factual paraphrase; no historic macroeconomic context; chronological milestones, undated event explicitly undated. Portrait of Lê Tuấn Hùng is a placeholder due to source crown clip art. Rồng Vàng uses existing Mùa Vàng original home photo rather than a repeated Bạch Long thumbnail. No production or CMS changes.",
+  "assets": [
+    {
+      "file": "assets/about/DSC_0061.jpg",
+      "sha256": "bc7b727c238d837c44c045c67fff3ac5510588bdc9e90c14718d1c78ac4d4ec2",
+      "width": 685,
+      "height": 823
+    },
+    {
+      "file": "assets/about/JPG2652_295x270.jpeg",
+      "sha256": "fbc39497346df79d52fbb455bf6ca8ddc032515dc748e5ce89d59247a20610f9",
+      "width": 295,
+      "height": 270
+    },
+    {
+      "file": "assets/about/JPG6701_295x270.jpeg",
+      "sha256": "d79263ed8907a37375a97a81e3c0799eb45a1a51586552e3af89a0cad8661f6f",
+      "width": 295,
+      "height": 270
+    },
+    {
+      "file": "assets/about/_DSC5140(1).jpg",
+      "sha256": "379ea00b373d389e2b62bc64ca49e37e0ce4935613c3d4895e95ebe9d69d4458",
+      "width": 751,
+      "height": 929
+    },
+    {
+      "file": "assets/about/d6e0c3a66a089056c919.jpg",
+      "sha256": "bc3dbf2f2ea53fe2607cc4587fa99ad649acbd87a2ed538a11558cec7245def1",
+      "width": 576,
+      "height": 721
+    },
+    {
+      "file": "assets/about/jpg1881_295x270.jpeg",
+      "sha256": "2fd06bcc1e33118f8059e342c3df182ac8b51f13654cc774e2f3543eb5f3f9f2",
+      "width": 295,
+      "height": 270
+    },
+    {
+      "file": "assets/about/jpg2057_295x270.jpeg",
+      "sha256": "b2274ab78882b337334521d2cd39daf88724da5294b24caede92fb800544449f",
+      "width": 295,
+      "height": 270
+    },
+    {
+      "file": "assets/about/jpg3974_295x270.jpeg",
+      "sha256": "2836ff53bdc80aa9db02630a59ad7353712986f8382f0c5095c47b9d0f4c4aa1",
+      "width": 295,
+      "height": 270
+    },
+    {
+      "file": "assets/about/jpg6084_295x270.jpeg",
+      "sha256": "563710ed39771741c30bf83553cdadb669c2340c6b2e2c74c308a9389f573f27",
+      "width": 295,
+      "height": 270
+    },
+    {
+      "file": "assets/about/jpg6684_295x270.jpeg",
+      "sha256": "fd5085d8f2db439c599a8bb6f6524d2a769e80a01fed20e80582200077382c84",
+      "width": 295,
+      "height": 270
+    },
+    {
+      "file": "assets/about/png2978_125x125.png",
+      "sha256": "ac47901fc4aa785fbd573657e3f5f1be6ca7653beedd2517d40eac6890382a16",
+      "width": 125,
+      "height": 125
+    },
+    {
+      "file": "assets/about/png3332_125x125.png",
+      "sha256": "70fa01727dff8b947a8c5405e0f0071e3d9dab95aade1817b70859e34823d8e6",
+      "width": 125,
+      "height": 125
+    },
+    {
+      "file": "assets/about/png8670_125x125.png",
+      "sha256": "feadc5a0bd0a5c52bbae4ae4da5bafe6021bd8be7486c45da74378597cfb2df0",
+      "width": 125,
+      "height": 125
+    }
+  ]
+}
