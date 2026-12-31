@@ -53,6 +53,9 @@ for el in root.xpath('//a[@href]'):
  elif val.startswith('javascript:'):el.set('href','#')
  else:
   el.set('href',url_for(val));el.set('target','_blank');el.set('rel','noopener noreferrer')
+# Remove the obsolete test social link; preserve official social icons and ministry badge.
+for el in root.xpath('//*[contains(concat(" ",normalize-space(@class)," ")," mxh_top ")]/a[@href="https://muavang.com/test"]'):
+ el.getparent().remove(el)
 # Explicit local resources; all currently broken image URLs get a single local placeholder.
 refs={};css_list=[];inline_css=[];img_refs=[];CSS_URL=re.compile(r'url\(\s*([\"\']?)(.*?)\1\s*\)',re.I)
 def register(raw,kind,base=BASE):
